@@ -22,6 +22,12 @@ namespace EFCore_Assignment_4.Configrations
                    .WithOne(m => m.Branch)
                    .HasForeignKey<Branch>(b => b.ManagerId)
                    .OnDelete(DeleteBehavior.Restrict);
+
+            builder.HasData(
+               new Branch { Code = "CAI-01", Name = "Cairo Main Branch", Address = "10 Tahrir Square, Cairo", PhoneNumber = "0227771111", ManagerId = 1 },
+               new Branch { Code = "ALX-01", Name = "Alexandria Branch", Address = "25 Corniche Road, Alexandria", PhoneNumber = "0345552222", ManagerId = 2 },
+               new Branch { Code = "GIZ-01", Name = "Giza Branch", Address = "7 Pyramids Street, Giza", PhoneNumber = "0233333333", ManagerId = 3 }
+           );
         }
     }
 }
