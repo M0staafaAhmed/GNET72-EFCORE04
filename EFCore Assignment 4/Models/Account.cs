@@ -6,7 +6,7 @@ namespace EFCore_Assignment_4.Models
 {
     internal class Account
     {
-        public int AccountNumber { get; set; }
+        public string AccountNumber { get; set; }
         public decimal CurrentBalance { get; set; }
         public AccountType AccountType { get; set; }
         public DateTime OpeningDate { get; set; }

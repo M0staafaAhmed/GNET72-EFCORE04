@@ -16,7 +16,7 @@ namespace EFCore_Assignment_4.Configrations
             builder.Property(b => b.Name).IsRequired().HasMaxLength(100);
             builder.Property(b => b.Address).IsRequired().HasMaxLength(200);
             builder.Property(b => b.PhoneNumber).IsRequired().HasMaxLength(20);
-            builder.ToTable(t => t.HasCheckConstraint("CK_Branch_PhoneNumber", "PhoneNumber LIKE '01%' AND LEN(PhoneNumber) >= 10 AND LEN(PhoneNumber) <= 20"));
+            builder.ToTable(t => t.HasCheckConstraint("CK_Branch_PhoneNumber", "PhoneNumber LIKE '0%' AND LEN(PhoneNumber) >= 10 AND LEN(PhoneNumber) <= 20"));
 
             builder.HasOne(b => b.Manager)
                    .WithOne(m => m.Branch)

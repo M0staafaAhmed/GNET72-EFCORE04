@@ -12,7 +12,7 @@ namespace EFCore_Assignment_4.Configrations
         public void Configure(EntityTypeBuilder<Customer> builder)
         {
             builder.HasKey(c => c.Id);
-            builder.Property(c => c.Id).UseIdentityColumn();
+            builder.Property(c => c.Id).UseIdentityColumn(1, 1);
             builder.Property(c => c.FullName).IsRequired().HasMaxLength(100);
             builder.Property(c => c.NationalId).IsRequired().HasMaxLength(20);
             builder.HasIndex(c => c.NationalId).IsUnique();

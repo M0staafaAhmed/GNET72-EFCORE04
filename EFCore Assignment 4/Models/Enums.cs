@@ -8,7 +8,7 @@ namespace EFCore_Assignment_4.Models
     {
         Savings = 1,
         Current,
-        FixedDeposit
+        Business
     }
 
     internal enum TransactionType
